@@ -1,6 +1,6 @@
 /* CK My Apps PWA — static files only, scoped to this app. */
 const PREFIX = "ckmyapps-pwa-s-m-t-h-";
-const CACHE = PREFIX + "30ad60cbbe-1";
+const CACHE = PREFIX + "30ad60cbbe-2";
 const BASE = self.registration.scope;
 const INDEX = new URL('index.html', BASE).href;
 const REQUIRED = [
